@@ -84,7 +84,7 @@ def set_completion_condition(world: World) -> None:
         for item in group:
           tempRule &= Has(item)
 
-        rule |= tempRule
+        rule &= tempRule
 
 
 
