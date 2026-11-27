@@ -16,336 +16,344 @@ PROG: list[ProgressionNode] = [
       [],
     ],
     "receive": [
-      "level:level1-1",
+      "level:1-1",
     ],
   },
   {
-    "room": "level1-1",
+    "room": "1-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level1-2",
-      "flag:beat level1-1",
+      "level:1-2",
+      "flag:beat 1-1",
     ],
   },
   {
-    "room": "level1-2",
+    "room": "1-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level1-3",
-      "flag:beat level1-2",
+      "level:1-3",
+      "level:1-shop",
+      "flag:beat 1-2",
     ],
   },
   {
-    "room": "level1-3",
+    "room": "1-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level1-4",
-      "flag:beat level1-3",
+      "level:1-4",
+      "flag:beat 1-3",
     ],
   },
   {
-    "room": "level1-4",
+    "room": "1-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level2-1",
-      "flag:beat level1-4",
+      "level:2-1",
+      "flag:beat 1-4",
     ],
   },
   {
-    "room": "level2-1",
+    "room": "2-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level2-2",
-      "flag:beat level2-1",
+      "level:2-2",
+      "flag:beat 2-1",
     ],
   },
   {
-    "room": "level2-2",
+    "room": "2-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level2-3",
-      "flag:beat level2-2",
+      "level:2-3",
+      "level:2-shop",
+      "flag:beat 2-2",
     ],
   },
   {
-    "room": "level2-3",
+    "room": "2-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level2-4",
-      "flag:beat level2-3",
+      "level:2-4",
+      "flag:beat 2-3",
     ],
   },
   {
-    "room": "level2-4",
+    "room": "2-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level3-1",
-      "flag:beat level2-4",
+      "level:3-1",
+      "flag:beat 2-4",
     ],
   },
   {
-    "room": "level3-1",
+    "room": "3-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level3-2",
-      "flag:beat level3-1",
+      "level:3-2",
+      "flag:beat 3-1",
     ],
   },
   {
-    "room": "level3-2",
+    "room": "3-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level3-3",
-      "flag:beat level3-2",
+      "level:3-3",
+      "level:3-shop",
+      "flag:beat 3-2",
     ],
   },
   {
-    "room": "level3-3",
+    "room": "3-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level3-4",
-      "flag:beat level3-3",
+      "level:3-4",
+      "flag:beat 3-3",
     ],
   },
   {
-    "room": "level3-4",
+    "room": "3-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level4-1",
-      "flag:beat level3-4",
+      "level:4-1",
+      "flag:beat 3-4",
     ],
   },
   {
-    "room": "level4-1",
+    "room": "4-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level4-2",
-      "flag:beat level4-1",
+      "level:4-2",
+      "flag:beat 4-1",
     ],
   },
   {
-    "room": "level4-2",
+    "room": "4-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level4-3",
-      "flag:beat level4-2",
+      "level:4-3",
+      "level:4-shop",
+      "flag:beat 4-2",
     ],
   },
   {
-    "room": "level4-3",
+    "room": "4-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level4-4",
-      "flag:beat level4-3",
+      "level:4-4",
+      "flag:beat 4-3",
     ],
   },
   {
-    "room": "level4-4",
+    "room": "4-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level5-1",
-      "flag:beat level4-4",
+      "level:5-1",
+      "flag:beat 4-4",
     ],
   },
   {
-    "room": "level5-1",
+    "room": "5-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level5-2",
-      "flag:beat level5-1",
+      "level:5-2",
+      "flag:beat 5-1",
     ],
   },
   {
-    "room": "level5-2",
+    "room": "5-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level5-3",
-      "flag:beat level5-2",
+      "level:5-3",
+      "level:5-shop",
+      "flag:beat 5-2",
     ],
   },
   {
-    "room": "level5-3",
+    "room": "5-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level5-4",
-      "flag:beat level5-3",
+      "level:5-4",
+      "flag:beat 5-3",
     ],
   },
   {
-    "room": "level5-4",
+    "room": "5-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level6-1",
-      "flag:beat level5-4",
+      "level:6-1",
+      "flag:beat 5-4",
     ],
   },
   {
-    "room": "level6-1",
+    "room": "6-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level6-2",
-      "flag:beat level6-1",
+      "level:6-2",
+      "flag:beat 6-1",
     ],
   },
   {
-    "room": "level6-2",
+    "room": "6-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level6-3",
-      "flag:beat level6-2",
+      "level:6-3",
+      "level:6-shop",
+      "flag:beat 6-2",
     ],
   },
   {
-    "room": "level6-3",
+    "room": "6-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level6-4",
-      "flag:beat level6-3",
+      "level:6-4",
+      "flag:beat 6-3",
     ],
   },
   {
-    "room": "level6-4",
+    "room": "6-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level7-1",
-      "flag:beat level6-4",
+      "level:7-1",
+      "flag:beat 6-4",
     ],
   },
   {
-    "room": "level7-1",
+    "room": "7-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level7-2",
-      "flag:beat level7-1",
+      "level:7-2",
+      "flag:beat 7-1",
     ],
   },
   {
-    "room": "level7-2",
+    "room": "7-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level7-3",
-      "flag:beat level7-2",
+      "level:7-3",
+      "level:7-shop",
+      "flag:beat 7-2",
     ],
   },
   {
-    "room": "level7-3",
+    "room": "7-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level7-4",
-      "flag:beat level7-3",
+      "level:7-4",
+      "flag:beat 7-3",
     ],
   },
   {
-    "room": "level7-4",
+    "room": "7-4",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level8-1",
-      "flag:beat level7-4",
+      "level:8-1",
+      "flag:beat 7-4",
     ],
   },
   {
-    "room": "level8-1",
+    "room": "8-1",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level8-2",
-      "flag:beat level8-1",
+      "level:8-2",
+      "flag:beat 8-1",
     ],
   },
   {
-    "room": "level8-2",
+    "room": "8-2",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level8-3",
-      "flag:beat level8-2",
+      "level:8-3",
+      "level:8-shop",
+      "flag:beat 8-2",
     ],
   },
   {
-    "room": "level8-3",
+    "room": "8-3",
     "requires": [
       [],
     ],
     "receive": [
-      "level:level8-4",
-      "flag:beat level8-3",
+      "level:8-4",
+      "flag:beat 8-3",
     ],
   },
   {
-    "room": "level8-4",
+    "room": "8-4",
     "requires": [
       [],
     ],
     "receive": [
-      # "level:level9-1",
-      "flag:beat level8-4",
+      # "level:9-1",
+      "flag:beat 8-4",
     ],
   },
   # {
-  #   "room": "level9-1",
+  #   "room": "9-1",
   #   "requires": [
   #     [],
   #   ],
   #   "receive": [
-  #     "flag:beat level8-4",
+  #     "flag:beat 8-4",
   #   ],
   # },
 ]

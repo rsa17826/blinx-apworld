@@ -39,7 +39,7 @@ ORIGIN_REGION: str = "menu"
 
 # Every region that exists in the world. This is the full node set of the
 # graph -- CONNECTIONS below are the edges.
-REGIONS: list[str] = ["menu"] + [f"level{w}-{l}" for l in range(1, 5) for w in range(1, 9)]
+REGIONS: list[str] = ["menu"] + [f"{w}-{l}" for l in range(1, 5) for w in range(1, 9)] + [f"{w}-shop" for w in range(1, 8)]
 print(REGIONS, "REGIONSREGIONSREGIONSREGIONS")
 
 
@@ -55,16 +55,30 @@ class Connection(TypedDict):
 # The directed edges of the region graph. Any topology is fine here: a
 # straight line, a menu-and-spoke (as below), a branching tree, a fully
 # connected mesh, one-way shortcuts, etc.
-CONNECTIONS: list[Connection] = [
-  {
-    "from_region": "menu",
-    "to_region": f"level{w}-{l}",
-    "name": f"Hub to level{w}-{l}",
-    "requires": [[f"level:level{w}-{l}"]],
-  }
-  for l in range(1, 5)
-  for w in range(1, 9)
-]
+from typing import cast
+
+CONNECTIONS: list[Connection] = cast(
+  list[Connection],
+  [
+    {
+      "from_region": "menu",
+      "to_region": f"{w}-{l}",
+      "name": f"world {w}-{l}",
+      "requires": [[f"level:{w}-{l}"]],
+    }
+    for l in range(1, 5)
+    for w in range(1, 9)
+  ]
+  + [
+    {
+      "from_region": "menu",
+      "to_region": f"{w}-shop",
+      "name": f"world {w}-shop",
+      "requires": [[f"level:{w}-shop"]],
+    }
+    for w in range(1, 8)
+  ],
+)
 
 
 class EventDef(TypedDict):
@@ -133,7 +147,7 @@ LINKED_EVENT_TEMPLATES: dict[str, str] = {}
 # gated by an option (rule is then just always-True).
 COMPLETION_OPTIONS: dict[str, list[list[str]]] = {
   "all_levels_complete": [
-    [f"flag:beat level{w}-{l}" for l in range(1, 5) for w in range(1, 9)],
+    [f"flag:beat {w}-{l}" for l in range(1, 5) for w in range(1, 9)],
   ]
 }
 
@@ -156,7 +170,7 @@ OPTIONS = {
   "Gameplay": (
     (
       "death_link",
-      "Links your fate to other players in the multiworld.\nWhen enabled, if you die, everyone else on Death Link dies too. If they die, you die. Use with caution!",
+      "Links your fate to other players in the multiworld.\nWhen enabled, if you die, everyone else on Death Link dies too. If they die, you die.",
       True,
       Toggle,
     ),
