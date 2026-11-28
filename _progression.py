@@ -82,7 +82,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-2",
     "requires": [
       [
-        "",
+        "canuse:button",
       ],
     ],
     "receive": [
@@ -94,42 +94,46 @@ PROG: list[ProgressionNode] = [
   {
     "room": "1-2",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "1-2",
     "requires": [
       [
-        "",
+        "canuse:button",
+      ],
+      [
+        "canuse:dbjump",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:gold",
     ],
   },
   {
     "room": "1-2",
     "requires": [
       [
-        "",
+        "canuse:dbjump",
+        "canuse:pause",
+      ],
+      [
+        "canuse:dbjump",
+        "canuse:rew",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:silver",
     ],
   },
   {
     "room": "1-3",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:1-4",
@@ -140,41 +144,38 @@ PROG: list[ProgressionNode] = [
     "room": "1-3",
     "requires": [
       [
-        "",
+        "sweeper:lv3",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
+    ],
+  },
+  {
+    "room": "1-3",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "cat:red",
     ],
   },
   {
     "room": "1-3",
     "requires": [
       [
-        "",
+        "sweeper:lv3",
+        "canuse:ff",
       ],
     ],
     "receive": [
-      "cat:2",
-    ],
-  },
-  {
-    "room": "1-3",
-    "requires": [
-      [
-        "",
-      ],
-    ],
-    "receive": [
-      "cat:3",
+      "cat:silver",
     ],
   },
   {
     "room": "1-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:2-1",
