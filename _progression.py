@@ -430,6 +430,173 @@ PROG: list[ProgressionNode] = [
       "flag:beat 8-4",
     ],
   },
+  {
+    "room": "1-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "canget:sweeper:lv2",
+    ],
+  },
+  {
+    "room": "2-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "canget:sweeper:lv2",
+      "trash:bomb",
+    ],
+  },
+  {
+    "room": "3-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "upg:moreTrash",
+      "canget:sweeper:lv2",
+      "canget:sweeper:sand", # 1
+      "trash:bomb",
+    ],
+  },
+  {
+    "room": "4-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "canget:sweeper:lv2",
+      "canget:sweeper:lv3",
+      "canget:sweeper:flame", # 2
+      "trash:bomb",
+      "trash:superBomb",
+    ],
+  },
+  {
+    "room": "5-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "canget:sweeper:lv2",
+      "canget:sweeper:sand", # 1
+      "trash:bomb",
+      "trash:superBomb",
+    ],
+  },
+  {
+    "room": "6-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:retryHolder",
+      "upg:timeHolder",
+      "canget:sweeper:lv2",
+      "canget:sweeper:lv3",
+      "canget:sweeper:flame", # 2
+      "canget:sweeper:freeze", # 2
+      "trash:bomb",
+      "trash:superBomb",
+    ],
+  },
+  {
+    "room": "7-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "upg:timeHolder",
+      "canget:sweeper:lv3",
+      "canget:sweeper:flame", # 2
+      "trash:bomb",
+      "trash:superBomb",
+      "trash:spikeBullet",
+    ],
+  },
+  {
+    "room": "8-shop",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "canget:sweeper:lv2",
+      "canget:sweeper:lv3",
+      "canget:sweeper:flame", # 2
+      "canget:sweeper:freeze", # 2
+      "canget:sweeper:sand", # 1
+      "trash:bomb",
+      "trash:superBomb",
+      "trash:spikeBullet",
+    ],
+  },
+  {
+    "room": "null-shop",
+    "requires": [
+      [
+        "canget:sweeper:lv2",
+      ],
+    ],
+    "receive": [
+      "sweeper:lv2",
+    ],
+  },
+  {
+    "room": "null-shop",
+    "requires": [
+      [
+        "canget:sweeper:lv3",
+      ],
+    ],
+    "receive": [
+      "sweeper:lv3",
+    ],
+  },
+  {
+    "room": "null-shop",
+    "requires": [
+      [
+        "canget:sweeper:flame", # 2
+      ],
+    ],
+    "receive": [
+      "sweeper:flame", # 2
+    ],
+  },
+  {
+    "room": "null-shop",
+    "requires": [
+      [
+        "canget:sweeper:freeze", # 2
+      ],
+    ],
+    "receive": [
+      "sweeper:freeze", # 2
+    ],
+  },
+  {
+    "room": "null-shop",
+    "requires": [
+      [
+        "canget:sweeper:sand", # 1
+      ],
+    ],
+    "receive": [
+      "sweeper:sand", # 1
+    ],
+  },
   # {
   #   "room": "9-1",
   #   "requires": [

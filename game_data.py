@@ -39,7 +39,7 @@ ORIGIN_REGION: str = "menu"
 
 # Every region that exists in the world. This is the full node set of the
 # graph -- CONNECTIONS below are the edges.
-REGIONS: list[str] = ["menu"] + [f"{w}-{l}" for l in range(1, 5) for w in range(1, 9)] + [f"{w}-shop" for w in range(1, 8)]
+REGIONS: list[str] = ["menu", "null-shop"] + [f"{w}-{l}" for l in range(1, 5) for w in range(1, 9)] + [f"{w}-shop" for w in range(1, 9)]
 print(REGIONS, "REGIONSREGIONSREGIONSREGIONS")
 
 
@@ -76,7 +76,16 @@ CONNECTIONS: list[Connection] = cast(
       "name": f"world {w}-shop",
       "requires": [[f"level:{w}-shop"]],
     }
-    for w in range(1, 8)
+    for w in range(1, 9)
+  ]
+  + [
+    {
+      "from_region": f"{w}-shop",
+      "to_region": "null-shop",
+      "name": f"null-{w}-shop",
+      "requires": [[]],
+    }
+    for w in range(1, 9)
   ],
 )
 
@@ -104,17 +113,17 @@ EVENTS: list[EventDef] = []
 # category X", it never hardcodes what the prefixes themselves are.
 
 # Prefixes for items that get placed as real, shuffled locations.
-LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:",)
+LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:", "cat:", "sweeper:")
 
 # Prefixes for items that are logic-only events (not real placed locations).
-EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:",)
+EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:", "canget:")
 
 # Prefixes for items that go in the real AP item pool as progression items.
-POOL_PROGRESSION_PREFIXES: tuple[str, ...] = ("level:",)
+POOL_PROGRESSION_PREFIXES: tuple[str, ...] = ("level:", "upg:", "sweeper:")
 
 # Prefixes for items that are never created as real pool items (they're
 # events/locations only, handled elsewhere in the item pool step).
-NON_POOL_PREFIXES: tuple[str, ...] = ("flag:",)
+NON_POOL_PREFIXES: tuple[str, ...] = ("flag:", "canget:", "cat:")
 
 # Items that always exist in the item pool regardless of whether they're
 # granted by any _progression.py node's "receive" list (e.g. abilities the
@@ -297,7 +306,7 @@ def validate_config() -> None:
         base = _base_name(item)
         if base not in core_and_receive_items:
           errors.append(f"{source_label} requires group {group} references item '{item}', which is not in CORE_ITEMS or any _progression.py node's 'receive' list.")
-        elif base.startswith(NON_POOL_PREFIXES):
+        elif base.startswith(NON_POOL_PREFIXES) and not base.startswith(EVENT_ITEM_PREFIXES):
           errors.append(f"{source_label} requires group {group} references item '{item}', which matches a NON_POOL_PREFIXES prefix -- it's never created as a real pool item, so it can never actually be granted to a player and used to satisfy this requirement.")
 
 

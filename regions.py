@@ -21,7 +21,11 @@ def reqs_to_rule(reqs: list[list[str]] | None) -> Rule | None:
   for option in reqs:
     sub_rule: Rule | None = None
     for item in option:
-      temprule = Has(item)
+      if "#" in item:
+        temprule = Has(item.split("#")[0], int(item.split("#")[1]))
+      else:
+        temprule = Has(item)
+
       sub_rule = temprule if sub_rule is None else (sub_rule & temprule)
 
     assert sub_rule is not None
