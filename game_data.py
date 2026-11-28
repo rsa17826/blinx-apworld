@@ -118,7 +118,7 @@ LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:", "cat:", "sweeper:", "upg:")
 EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:", "canget:")
 
 # Prefixes for items that go in the real AP item pool as progression items.
-POOL_PROGRESSION_PREFIXES: tuple[str, ...] = ("level:", "upg:", "sweeper:", "canuse:")
+POOL_PROGRESSION_PREFIXES: tuple[str, ...] = ("level:", "upg:", "sweeper:", "move:")
 
 # Prefixes for items that are never created as real pool items (they're
 # events/locations only, handled elsewhere in the item pool step).
@@ -130,7 +130,7 @@ NON_POOL_PREFIXES: tuple[str, ...] = ("flag:", "canget:", "cat:")
 # progression node). Previously called "moves" for this particular game --
 # there's nothing move-specific about the mechanism itself.
 # NOTE used for all items that are only added in the ap and not origionaly in the game as if not granted in game they wont be in any receives
-CORE_ITEMS: tuple[str, ...] = ("canuse:pause", "canuse:ff", "canuse:rew", "canuse:rec", "canuse:slow", "canuse:fdm", "canuse:button", "canuse:dbjump")
+CORE_ITEMS: tuple[str, ...] = ("move:pause", "move:ff", "move:rew", "move:rec", "move:slow", "move:fdm", "move:button", "move:dbjump")
 
 # Filler / trap items. Anything starting with "trap:" is classified as a
 # trap, everything else here is classified as ordinary filler.

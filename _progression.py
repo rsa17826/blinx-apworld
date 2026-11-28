@@ -24,7 +24,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-1",
     "requires": [
       [
-        "canuse:button",
+        "move:button",
       ],
     ],
     "receive": [
@@ -35,13 +35,13 @@ PROG: list[ProgressionNode] = [
     "room": "1-1",
     "requires": [
       [
-        "canuse:slow",
+        "move:slow",
       ],
       [
-        "canuse:pause",
+        "move:pause",
       ],
       [
-        "canuse:fdm",
+        "move:fdm",
       ],
     ],
     "receive": [
@@ -55,8 +55,8 @@ PROG: list[ProgressionNode] = [
         "sweeper:lv3",
       ],
       [
-        "canuse:button",
-        "canuse:dbjump",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -67,11 +67,11 @@ PROG: list[ProgressionNode] = [
     "room": "1-1",
     "requires": [
       [
-        "canuse:rew",
+        "move:rew",
       ],
       [
-        "canuse:button",
-        "canuse:dbjump",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -82,7 +82,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-2",
     "requires": [
       [
-        "canuse:button",
+        "move:button",
       ],
     ],
     "receive": [
@@ -104,10 +104,10 @@ PROG: list[ProgressionNode] = [
     "room": "1-2",
     "requires": [
       [
-        "canuse:button",
+        "move:button",
       ],
       [
-        "canuse:dbjump",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -118,12 +118,12 @@ PROG: list[ProgressionNode] = [
     "room": "1-2",
     "requires": [
       [
-        "canuse:dbjump",
-        "canuse:pause",
+        "move:dbjump",
+        "move:pause",
       ],
       [
-        "canuse:dbjump",
-        "canuse:rew",
+        "move:dbjump",
+        "move:rew",
       ],
     ],
     "receive": [
@@ -165,7 +165,7 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:lv3",
-        "canuse:ff",
+        "move:ff",
       ],
     ],
     "receive": [
@@ -186,7 +186,16 @@ PROG: list[ProgressionNode] = [
     "room": "2-1",
     "requires": [
       [
-        "",
+        "move:rew",
+        "move:button",
+      ],
+      [
+        "move:pause",
+        "move:button",
+      ],
+      [
+        "move:fdm",
+        "move:button",
       ],
     ],
     "receive": [
@@ -197,41 +206,58 @@ PROG: list[ProgressionNode] = [
   {
     "room": "2-1",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "2-1",
     "requires": [
       [
-        "",
+        "sweeper:water",
+        "move:pause",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:gold",
     ],
   },
   {
     "room": "2-1",
     "requires": [
       [
-        "",
+        "sweeper:water",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:silver",
     ],
   },
   {
     "room": "2-2",
     "requires": [
       [
-        "",
+        "move:rew",
+        "move:button",
+      ],
+      [
+        "move:pause",
+        "move:button",
+      ],
+      [
+        "move:fdm",
+        "move:button",
+      ],
+      [
+        "move:slow",
+        "move:button",
       ],
     ],
     "receive": [
@@ -244,22 +270,26 @@ PROG: list[ProgressionNode] = [
     "room": "2-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "2-2",
     "requires": [
       [
-        "",
+        "sweeper:lv3",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:gold",
     ],
   },
   {

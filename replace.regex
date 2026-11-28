@@ -4,13 +4,16 @@
 @info remove "$1" when option fixed
 @endregex
 
-@regex move:
-@replace canuse:
+@regex mvoe:
+@replace move:
+@endregex
+@regex canuse:
+@replace move:
 @endregex
 
-@regex "(canuse:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump)")([^"]*))"
+@regex "(move:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump)")([^"]*))"
 @errgroup 1
-@info invalid canuse $2
+@info invalid move $2
 @endregex
 @regex "(cat:(?!(?:red|gold|silver)")([^"]*))"
 @errgroup 1
