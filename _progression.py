@@ -17,6 +17,9 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -27,6 +30,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:1-2",
       "flag:beat 1-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -38,6 +44,9 @@ PROG: list[ProgressionNode] = [
       "level:1-3",
       "level:1-shop",
       "flag:beat 1-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -48,6 +57,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:1-4",
       "flag:beat 1-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -68,6 +80,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:2-2",
       "flag:beat 2-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -79,6 +94,10 @@ PROG: list[ProgressionNode] = [
       "level:2-3",
       "level:2-shop",
       "flag:beat 2-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -89,6 +108,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:2-4",
       "flag:beat 2-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -109,6 +132,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:3-2",
       "flag:beat 3-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -120,6 +146,9 @@ PROG: list[ProgressionNode] = [
       "level:3-3",
       "level:3-shop",
       "flag:beat 3-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -130,6 +159,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:3-4",
       "flag:beat 3-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -150,6 +182,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:4-2",
       "flag:beat 4-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -161,6 +197,10 @@ PROG: list[ProgressionNode] = [
       "level:4-3",
       "level:4-shop",
       "flag:beat 4-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -171,6 +211,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:4-4",
       "flag:beat 4-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -191,6 +235,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:5-2",
       "flag:beat 5-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -202,6 +249,9 @@ PROG: list[ProgressionNode] = [
       "level:5-3",
       "level:5-shop",
       "flag:beat 5-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -212,6 +262,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:5-4",
       "flag:beat 5-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -232,6 +285,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:6-2",
       "flag:beat 6-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -243,6 +299,9 @@ PROG: list[ProgressionNode] = [
       "level:6-3",
       "level:6-shop",
       "flag:beat 6-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -253,6 +312,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:6-4",
       "flag:beat 6-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -273,6 +335,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:7-2",
       "flag:beat 7-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -284,6 +350,10 @@ PROG: list[ProgressionNode] = [
       "level:7-3",
       "level:7-shop",
       "flag:beat 7-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -294,6 +364,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:7-4",
       "flag:beat 7-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
+      "cat:4",
     ],
   },
   {
@@ -314,6 +388,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:8-2",
       "flag:beat 8-1",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -325,6 +402,9 @@ PROG: list[ProgressionNode] = [
       "level:8-3",
       "level:8-shop",
       "flag:beat 8-2",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {
@@ -335,6 +415,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "level:8-4",
       "flag:beat 8-3",
+      "cat:1",
+      "cat:2",
+      "cat:3",
     ],
   },
   {

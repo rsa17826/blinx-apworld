@@ -175,14 +175,6 @@ OPTIONS = {
       Toggle,
     ),
   ),
-  # "?": (
-  #   (
-  #     "weight_early_checks",
-  #     "makes some early checks more likely to have items that unlock more\ncan get gen failures from ~29.2% to ~6.3% (tested over 1000 gens)\npresumably only useful for singleplayer",
-  #     True,
-  #     Toggle,
-  #   ),
-  # ),
   "Win Condition": (
     (
       "all_levels_complete",
