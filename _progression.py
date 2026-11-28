@@ -17,55 +17,164 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-1",
-      "cat:1",
-      "cat:2",
-      "cat:3",
+      "flag:beat 1-1",
     ],
   },
   {
     "room": "1-1",
     "requires": [
-      [],
+      [
+        "canuse:button",
+      ],
     ],
     "receive": [
       "level:1-2",
-      "flag:beat 1-1",
-      "cat:1",
-      "cat:2",
-      "cat:3",
+    ],
+  },
+  {
+    "room": "1-1",
+    "requires": [
+      [
+        "canuse:slow",
+      ],
+      [
+        "canuse:pause",
+      ],
+      [
+        "canuse:fdm",
+      ],
+    ],
+    "receive": [
+      "cat:silver",
+    ],
+  },
+  {
+    "room": "1-1",
+    "requires": [
+      [
+        "sweeper:lv3",
+      ],
+      [
+        "canuse:button",
+        "canuse:dbjump",
+      ],
+    ],
+    "receive": [
+      "cat:red",
+    ],
+  },
+  {
+    "room": "1-1",
+    "requires": [
+      [
+        "canuse:rew",
+      ],
+      [
+        "canuse:button",
+        "canuse:dbjump",
+      ],
+    ],
+    "receive": [
+      "cat:gold",
     ],
   },
   {
     "room": "1-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:1-3",
       "level:1-shop",
       "flag:beat 1-2",
+    ],
+  },
+  {
+    "room": "1-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "1-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "1-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "1-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:1-4",
       "flag:beat 1-3",
+    ],
+  },
+  {
+    "room": "1-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "1-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "1-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "1-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:2-1",
@@ -75,49 +184,167 @@ PROG: list[ProgressionNode] = [
   {
     "room": "2-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:2-2",
       "flag:beat 2-1",
+    ],
+  },
+  {
+    "room": "2-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "2-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "2-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "2-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:2-3",
       "level:2-shop",
       "flag:beat 2-2",
+    ],
+  },
+  {
+    "room": "2-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "2-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "2-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "2-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "2-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:2-4",
       "flag:beat 2-3",
+    ],
+  },
+  {
+    "room": "2-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "2-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "2-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "2-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "2-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:3-1",
@@ -127,47 +354,145 @@ PROG: list[ProgressionNode] = [
   {
     "room": "3-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:3-2",
       "flag:beat 3-1",
+    ],
+  },
+  {
+    "room": "3-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "3-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "3-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "3-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:3-3",
       "level:3-shop",
       "flag:beat 3-2",
+    ],
+  },
+  {
+    "room": "3-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "3-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "3-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "3-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:3-4",
       "flag:beat 3-3",
+    ],
+  },
+  {
+    "room": "3-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "3-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "3-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "3-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:4-1",
@@ -177,50 +502,178 @@ PROG: list[ProgressionNode] = [
   {
     "room": "4-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:4-2",
       "flag:beat 4-1",
+    ],
+  },
+  {
+    "room": "4-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "4-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "4-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "4-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "4-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:4-3",
       "level:4-shop",
       "flag:beat 4-2",
+    ],
+  },
+  {
+    "room": "4-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "4-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "4-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "4-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "4-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:4-4",
       "flag:beat 4-3",
+    ],
+  },
+  {
+    "room": "4-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "4-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "4-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "4-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "4-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:5-1",
@@ -230,47 +683,145 @@ PROG: list[ProgressionNode] = [
   {
     "room": "5-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:5-2",
       "flag:beat 5-1",
+    ],
+  },
+  {
+    "room": "5-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "5-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "5-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "5-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:5-3",
       "level:5-shop",
       "flag:beat 5-2",
+    ],
+  },
+  {
+    "room": "5-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "5-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "5-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "5-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:5-4",
       "flag:beat 5-3",
+    ],
+  },
+  {
+    "room": "5-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "5-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "5-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "5-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:6-1",
@@ -280,47 +831,145 @@ PROG: list[ProgressionNode] = [
   {
     "room": "6-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:6-2",
       "flag:beat 6-1",
+    ],
+  },
+  {
+    "room": "6-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "6-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "6-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "6-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:6-3",
       "level:6-shop",
       "flag:beat 6-2",
+    ],
+  },
+  {
+    "room": "6-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "6-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "6-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "6-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:6-4",
       "flag:beat 6-3",
+    ],
+  },
+  {
+    "room": "6-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "6-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "6-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "6-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:7-1",
@@ -330,50 +979,178 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:7-2",
       "flag:beat 7-1",
+    ],
+  },
+  {
+    "room": "7-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "7-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "7-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "7-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "7-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:7-3",
       "level:7-shop",
       "flag:beat 7-2",
+    ],
+  },
+  {
+    "room": "7-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "7-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "7-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "7-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "7-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:7-4",
       "flag:beat 7-3",
+    ],
+  },
+  {
+    "room": "7-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "7-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "7-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
+    ],
+  },
+  {
+    "room": "7-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:4",
     ],
   },
   {
     "room": "7-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:8-1",
@@ -383,47 +1160,145 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-1",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:8-2",
       "flag:beat 8-1",
+    ],
+  },
+  {
+    "room": "8-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "8-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "8-1",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "8-2",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:8-3",
       "level:8-shop",
       "flag:beat 8-2",
+    ],
+  },
+  {
+    "room": "8-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "8-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "8-2",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "8-3",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "level:8-4",
       "flag:beat 8-3",
+    ],
+  },
+  {
+    "room": "8-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:1",
+    ],
+  },
+  {
+    "room": "8-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:2",
+    ],
+  },
+  {
+    "room": "8-3",
+    "requires": [
+      [
+        "",
+      ],
+    ],
+    "receive": [
       "cat:3",
     ],
   },
   {
     "room": "8-4",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       # "level:9-1",
@@ -433,7 +1308,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "1-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -444,7 +1321,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "2-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -456,7 +1335,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "3-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -470,7 +1351,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "4-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -485,7 +1368,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "5-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -499,7 +1384,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "6-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:retryHolder",
@@ -515,7 +1402,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "upg:timeHolder",
@@ -529,7 +1418,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-shop",
     "requires": [
-      [],
+      [
+        "",
+      ],
     ],
     "receive": [
       "canget:sweeper:lv2",
@@ -600,7 +1491,8 @@ PROG: list[ProgressionNode] = [
   # {
   #   "room": "9-1",
   #   "requires": [
-  #     [],
+  #     [
+  # "",],
   #   ],
   #   "receive": [
   #     "flag:beat 8-4",
