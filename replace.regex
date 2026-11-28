@@ -10,6 +10,9 @@
 @regex canuse:
 @replace move:
 @endregex
+@regex sweeper:freeze
+@replace sweeper:water
+@endregex
 
 @regex "(move:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump|target)")([^"]*))"
 @errgroup 1

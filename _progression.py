@@ -17,7 +17,6 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-1",
-      "flag:beat 1-1",
     ],
   },
   {
@@ -29,6 +28,7 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-2",
+      "flag:beat 1-1",
     ],
   },
   {
@@ -1671,7 +1671,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:lv2",
       "canget:sweeper:lv3",
       "canget:sweeper:flame", # 2
-      "canget:sweeper:freeze", # 2
+      "canget:sweeper:water", # 2
       "trash:bomb",
       "trash:superBomb",
     ],
@@ -1703,7 +1703,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:lv2",
       "canget:sweeper:lv3",
       "canget:sweeper:flame", # 2
-      "canget:sweeper:freeze", # 2
+      "canget:sweeper:water", # 2
       "canget:sweeper:sand", # 1
       "trash:bomb",
       "trash:superBomb",
@@ -1747,11 +1747,11 @@ PROG: list[ProgressionNode] = [
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:freeze", # 2
+        "canget:sweeper:water", # 2
       ],
     ],
     "receive": [
-      "sweeper:freeze", # 2
+      "sweeper:water", # 2
     ],
   },
   {
