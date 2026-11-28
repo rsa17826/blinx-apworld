@@ -113,7 +113,7 @@ EVENTS: list[EventDef] = []
 # category X", it never hardcodes what the prefixes themselves are.
 
 # Prefixes for items that get placed as real, shuffled locations.
-LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:", "cat:", "sweeper:")
+LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:", "cat:", "sweeper:", "upg:")
 
 # Prefixes for items that are logic-only events (not real placed locations).
 EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:", "canget:")
