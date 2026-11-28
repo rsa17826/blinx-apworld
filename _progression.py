@@ -256,6 +256,10 @@ PROG: list[ProgressionNode] = [
         "move:button",
       ],
       [
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
         "move:slow",
         "move:button",
       ],
@@ -282,10 +286,15 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:lv3",
+        "move:button",
       ],
       [
         "move:dbjump",
         "move:fdm",
+      ],
+      [
+        "move:rew",
+        "move:button",
       ],
     ],
     "receive": [
@@ -296,29 +305,32 @@ PROG: list[ProgressionNode] = [
     "room": "2-2",
     "requires": [
       [
-        "",
+        "sweeper:lv2",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:blue",
     ],
   },
   {
     "room": "2-2",
     "requires": [
       [
-        "",
+        "move:rew",
       ],
     ],
     "receive": [
-      "cat:4",
+      "cat:silver",
     ],
   },
   {
     "room": "2-3",
     "requires": [
       [
-        "",
+        "move:target",
+      ],
+      [
+        "move:fdm",
       ],
     ],
     "receive": [
@@ -330,44 +342,60 @@ PROG: list[ProgressionNode] = [
     "room": "2-3",
     "requires": [
       [
-        "",
+        "move:target",
+      ],
+      [
+        "move:fdm",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "2-3",
     "requires": [
       [
-        "",
+        "move:target",
+        "sweeper:lv3",
+      ],
+      [
+        "move:fdm",
+        "sweeper:lv3",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:blue",
     ],
   },
   {
     "room": "2-3",
     "requires": [
       [
-        "",
+        "move:target",
+        "sweeper:water",
+      ],
+      [
+        "move:fdm",
+        "sweeper:water",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:silver",
     ],
   },
   {
     "room": "2-3",
     "requires": [
       [
-        "",
+        "move:target",
+      ],
+      [
+        "move:fdm",
       ],
     ],
     "receive": [
-      "cat:4",
+      "cat:gold",
     ],
   },
   {

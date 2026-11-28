@@ -11,11 +11,11 @@
 @replace move:
 @endregex
 
-@regex "(move:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump)")([^"]*))"
+@regex "(move:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump|target)")([^"]*))"
 @errgroup 1
 @info invalid move $2
 @endregex
-@regex "(cat:(?!(?:red|gold|silver)")([^"]*))"
+@regex "(cat:(?!(?:red|gold|silver|blue)")([^"]*))"
 @errgroup 1
 @info invalid cat $2
 @endregex
