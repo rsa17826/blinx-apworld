@@ -233,7 +233,7 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:water",
-        "move:dbjump",
+        # "move:dbjump", # only to get out
       ],
     ],
     "receive": [
@@ -776,7 +776,7 @@ PROG: list[ProgressionNode] = [
     "room": "4-2",
     "requires": [
       [
-        "",
+        "move:button",
       ],
     ],
     "receive": [
@@ -789,51 +789,54 @@ PROG: list[ProgressionNode] = [
     "room": "4-2",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+        "sweeper:lv2",
+      ],
+      [
+        "move:pause",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
+    ],
+  },
+  {
+    "room": "4-2",
+    "requires": [
+      [],
+    ],
+    "receive": [
+      "cat:silver",
     ],
   },
   {
     "room": "4-2",
     "requires": [
       [
-        "",
+        "sweeper:lv2",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:red",
     ],
   },
   {
     "room": "4-2",
     "requires": [
       [
-        "",
+        "move:button",
       ],
     ],
     "receive": [
-      "cat:3",
-    ],
-  },
-  {
-    "room": "4-2",
-    "requires": [
-      [
-        "",
-      ],
-    ],
-    "receive": [
-      "cat:4",
+      "cat:blue",
     ],
   },
   {
     "room": "4-3",
     "requires": [
       [
-        "",
+        "move:button",
       ],
     ],
     "receive": [
@@ -844,53 +847,50 @@ PROG: list[ProgressionNode] = [
   {
     "room": "4-3",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
-      "cat:1",
+      "cat:silver",
     ],
   },
   {
     "room": "4-3",
     "requires": [
       [
-        "",
+        "move:button",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:blue",
     ],
   },
   {
     "room": "4-3",
     "requires": [
       [
-        "",
+        "move:button",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:red",
     ],
   },
   {
     "room": "4-3",
     "requires": [
       [
-        "",
+        "move:button",
+        "sweeper:lv3",
       ],
     ],
     "receive": [
-      "cat:4",
+      "cat:gold",
     ],
   },
   {
     "room": "4-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:5-1",
