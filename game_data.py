@@ -115,14 +115,14 @@ EVENTS: list[EventDef] = []
 LOCATION_ITEM_PREFIXES: tuple[str, ...] = ("level:", "cat:", "sweeper:", "upg:")
 
 # Prefixes for items that are logic-only events (not real placed locations).
-EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:", "canget:")
+EVENT_ITEM_PREFIXES: tuple[str, ...] = ("flag:", "canget:", "trash:")
 
 # Prefixes for items that go in the real AP item pool as progression items.
 POOL_PROGRESSION_PREFIXES: tuple[str, ...] = ("level:", "upg:", "sweeper:", "move:")
 
 # Prefixes for items that are never created as real pool items (they're
 # events/locations only, handled elsewhere in the item pool step).
-NON_POOL_PREFIXES: tuple[str, ...] = ("flag:", "canget:", "cat:")
+NON_POOL_PREFIXES: tuple[str, ...] = ("flag:", "canget:", "cat:", "trash:")
 
 # Items that always exist in the item pool regardless of whether they're
 # granted by any _progression.py node's "receive" list (e.g. abilities the

@@ -1888,7 +1888,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:lv3",
       "canget:sweeper:flame", # 2
       "trash:bomb",
-      "trash:superBomb",
+      "trash:superbomb",
     ],
   },
   {
@@ -1904,7 +1904,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:lv2",
       "canget:sweeper:sand", # 1
       "trash:bomb",
-      "trash:superBomb",
+      "trash:superbomb",
     ],
   },
   {
@@ -1922,7 +1922,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:flame", # 2
       "canget:sweeper:water", # 2
       "trash:bomb",
-      "trash:superBomb",
+      "trash:superbomb",
     ],
   },
   {
@@ -1937,7 +1937,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:lv3",
       "canget:sweeper:flame", # 2
       "trash:bomb",
-      "trash:superBomb",
+      "trash:superbomb",
       "trash:spikeBullet",
     ],
   },
@@ -1955,7 +1955,7 @@ PROG: list[ProgressionNode] = [
       "canget:sweeper:water", # 2
       "canget:sweeper:sand", # 1
       "trash:bomb",
-      "trash:superBomb",
+      "trash:superbomb",
       "trash:spikeBullet",
     ],
   },
