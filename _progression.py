@@ -618,9 +618,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "3-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:4-1",
@@ -631,7 +629,15 @@ PROG: list[ProgressionNode] = [
     "room": "4-1",
     "requires": [
       [
-        "",
+        "move:rec",
+      ],
+      [
+        "trash:superbomb",
+        "move:dbjump",
+      ],
+      [
+        "move:fdm",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -643,44 +649,76 @@ PROG: list[ProgressionNode] = [
     "room": "4-1",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
+        "move:rec",
+        "sweeper:lv2",
+      ],
+      [
+        "trash:superbomb",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
     ],
   },
   {
     "room": "4-1",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
+        "move:rec",
+        "move:dbjump",
+      ],
+      [
+        "trash:superbomb",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "4-1",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
+        "move:rec",
+        "move:dbjump",
+      ],
+      [
+        "trash:superbomb",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:blue",
     ],
   },
   {
     "room": "4-1",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
+        "move:rec",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:4",
+      "cat:red",
     ],
   },
   {
