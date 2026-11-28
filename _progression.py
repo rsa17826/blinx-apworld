@@ -630,6 +630,18 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:rec",
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:pause",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:rew",
+        "move:button",
       ],
       [
         "trash:superbomb",
@@ -654,6 +666,20 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:rec",
+        "move:slow",
+        "move:button",
+        "sweeper:lv2",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
+        "sweeper:lv2",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
         "sweeper:lv2",
       ],
       [
@@ -675,6 +701,20 @@ PROG: list[ProgressionNode] = [
       [
         "move:rec",
         "move:dbjump",
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:dbjump",
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:dbjump",
+        "move:slow",
+        "move:button",
       ],
       [
         "trash:superbomb",
@@ -694,7 +734,18 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:rec",
-        "move:dbjump",
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
       ],
       [
         "trash:superbomb",
