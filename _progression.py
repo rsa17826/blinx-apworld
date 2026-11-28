@@ -901,7 +901,7 @@ PROG: list[ProgressionNode] = [
     "room": "5-1",
     "requires": [
       [
-        "",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -913,33 +913,44 @@ PROG: list[ProgressionNode] = [
     "room": "5-1",
     "requires": [
       [
-        "",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "5-1",
     "requires": [
       [
-        "",
+        "move:pause",
+      ],
+      [
+        "move:slow",
+      ],
+      [
+        "move:rew",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "5-1",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:pause",
+      ],
+      [
+        "move:dbjump",
+        "move:pause",
+        "move:rew",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:gold",
     ],
   },
   {
