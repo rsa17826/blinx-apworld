@@ -1052,7 +1052,8 @@ PROG: list[ProgressionNode] = [
     "room": "5-3",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -1064,41 +1065,47 @@ PROG: list[ProgressionNode] = [
     "room": "5-3",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:fdm",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "5-3",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "5-3",
     "requires": [
       [
-        "",
+        "move:pause",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:gold",
     ],
   },
   {
     "room": "5-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:6-1",
@@ -1109,7 +1116,31 @@ PROG: list[ProgressionNode] = [
     "room": "6-1",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+        "move:button",
+        "move:target",
+      ],
+      [
+        "move:rec",
+        "move:pause",
+        "move:dbjump",
+        "move:button",
+        "move:target",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:dbjump",
+        "move:button",
+        "move:target",
+      ],
+      [
+        "move:rec",
+        "move:rew",
+        "move:dbjump",
+        "move:button",
+        "move:target",
       ],
     ],
     "receive": [
@@ -1121,40 +1152,59 @@ PROG: list[ProgressionNode] = [
     "room": "6-1",
     "requires": [
       [
-        "",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
     ],
   },
   {
     "room": "6-1",
     "requires": [
       [
-        "",
+        "sweeper:lv3",
+        "move:dbjump",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "6-1",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
-      "cat:3",
+      "cat:red",
     ],
   },
   {
     "room": "6-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
+      ],
+      [
+        "move:fdm",
+        "move:button",
+      ],
+      [
+        "move:slow",
+        "move:button",
+      ],
+      [
+        "move:pause",
+        "move:button",
+      ],
+      [
+        "move:rew",
+        "move:button",
       ],
     ],
     "receive": [
@@ -1167,40 +1217,126 @@ PROG: list[ProgressionNode] = [
     "room": "6-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:slow",
+        "move:button",
+        "move:dbjump",
+        # "sweeper:lv3", out only
+      ],
+      [
+        "move:pause",
+        "move:button",
+        "move:dbjump",
+        # "sweeper:lv3", out only
+      ],
+      [
+        "move:rew",
+        "move:button",
+        "move:dbjump",
+        # "sweeper:lv3", out only
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:silver",
     ],
   },
   {
     "room": "6-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:slow",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:pause",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:rew",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:gold",
     ],
   },
   {
     "room": "6-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:slow",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:pause",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:rew",
+        "move:button",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:red",
     ],
   },
   {
     "room": "6-3",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:rec",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:rec",
       ],
     ],
     "receive": [
@@ -1212,41 +1348,98 @@ PROG: list[ProgressionNode] = [
     "room": "6-3",
     "requires": [
       [
-        "",
+        "move:dbjump",
+      ],
+      [
+        "move:dbjump",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rec",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
     ],
   },
   {
     "room": "6-3",
     "requires": [
       [
-        "",
+        "move:dbjump",
+      ],
+      [
+        "move:dbjump",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rec",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "6-3",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:rew",
+        "move:rec",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:button",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "move:rec",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:red",
     ],
   },
   {
     "room": "6-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "level:7-1",
@@ -1257,7 +1450,24 @@ PROG: list[ProgressionNode] = [
     "room": "7-1",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:fdm",
+      ],
+      [
+        "move:button",
+        "move:pause",
+      ],
+      [
+        "move:button",
+        "move:rec",
+      ],
+      [
+        "move:button",
+        "move:slow",
+      ],
+      [
+        "move:button",
+        "move:rew",
       ],
     ],
     "receive": [
@@ -1269,22 +1479,61 @@ PROG: list[ProgressionNode] = [
     "room": "7-1",
     "requires": [
       [
-        "",
+        "sweeper:lv3",
+        "move:button",
+        "move:fdm",
+      ],
+      [
+        "sweeper:lv3",
+        "move:button",
+        "move:pause",
+      ],
+      [
+        "sweeper:lv3",
+        "move:button",
+        "move:rec",
+      ],
+      [
+        "sweeper:lv3",
+        "move:button",
+        "move:slow",
+      ],
+      [
+        "sweeper:lv3",
+        "move:button",
+        "move:rew",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:gold",
     ],
   },
   {
     "room": "7-1",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:fdm",
+      ],
+      [
+        "move:button",
+        "move:pause",
+      ],
+      [
+        "move:button",
+        "move:rec",
+      ],
+      [
+        "move:button",
+        "move:slow",
+      ],
+      [
+        "move:button",
+        "move:rew",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
