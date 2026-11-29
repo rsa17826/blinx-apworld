@@ -1968,7 +1968,13 @@ PROG: list[ProgressionNode] = [
     "room": "8-2",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:dbjump",
+      ],
+      [
+        "move:dbjump",
+        "move:ff",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -1981,40 +1987,73 @@ PROG: list[ProgressionNode] = [
     "room": "8-2",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:pause",
+      ],
+      [
+        "move:dbjump",
+        "move:pause",
+        "move:ff",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "8-2",
     "requires": [
       [
-        "",
+        "move:button",
+        "move:pause",
+        "move:ff",
+      ],
+      [
+        "move:dbjump",
+        "move:pause",
+        "move:ff",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:silver",
     ],
   },
   {
     "room": "8-2",
     "requires": [
       [
-        "",
+        "move:dbjump",
+        "move:ff",
+      ],
+      [
+        "move:dbjump",
+        "sweeper:flame",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:gold",
     ],
   },
   {
     "room": "8-3",
     "requires": [
       [
-        "",
+        "move:pause",
+        "move:rec",
+      ],
+      [
+        "move:fdm",
+        "move:rec",
+        "move:dbjump",
+      ],
+      [
+        "move:pause",
+        "move:ff",
+      ],
+      [
+        "move:fdm",
+        "move:ff",
+        "move:dbjump",
       ],
     ],
     "receive": [
@@ -2026,41 +2065,46 @@ PROG: list[ProgressionNode] = [
     "room": "8-3",
     "requires": [
       [
-        "",
+        "move:fdm",
+        "move:dbjump",
+      ],
+      [
+        "move:pause",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:1",
+      "cat:red",
     ],
   },
   {
     "room": "8-3",
     "requires": [
       [
-        "",
+        "move:pause",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:2",
+      "cat:gold",
     ],
   },
   {
     "room": "8-3",
     "requires": [
       [
-        "",
+        "move:pause",
+        "move:dbjump",
       ],
     ],
     "receive": [
-      "cat:3",
+      "cat:silver",
     ],
   },
   {
     "room": "8-4",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       # "level:9-1",
@@ -2070,9 +2114,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "1-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2083,9 +2125,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "2-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2097,9 +2137,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "3-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2113,9 +2151,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "4-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2130,9 +2166,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "5-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2146,9 +2180,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "6-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:retryHolder",
@@ -2164,9 +2196,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "upg:timeHolder",
@@ -2180,9 +2210,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-shop",
     "requires": [
-      [
-        "",
-      ],
+      [],
     ],
     "receive": [
       "canget:sweeper:lv2",
@@ -2254,7 +2282,7 @@ PROG: list[ProgressionNode] = [
   #   "room": "9-1",
   #   "requires": [
   #     [
-  # "",],
+  # ],
   #   ],
   #   "receive": [
   #     "flag:beat 8-4",
