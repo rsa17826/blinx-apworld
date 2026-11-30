@@ -16,6 +16,9 @@
 @regex sweeper:fire
 @replace sweeper:flame
 @endregex
+@regex sweeper:lv([23])
+@replace sweeper:t$1
+@endregex
 
 @regex "(move:(?!(?:pause|ff|rew|slow|rec|fdm|button|dbjump|target)")([^"]*))"
 @errgroup 1

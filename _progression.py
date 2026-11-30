@@ -52,7 +52,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-1",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
       [
         "move:button",
@@ -144,7 +144,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-3",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -164,7 +164,7 @@ PROG: list[ProgressionNode] = [
     "room": "1-3",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:ff",
       ],
     ],
@@ -285,7 +285,7 @@ PROG: list[ProgressionNode] = [
     "room": "2-2",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
       ],
       [
@@ -305,7 +305,7 @@ PROG: list[ProgressionNode] = [
     "room": "2-2",
     "requires": [
       [
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
     ],
     "receive": [
@@ -357,11 +357,11 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:target",
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
       [
         "move:fdm",
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -429,7 +429,7 @@ PROG: list[ProgressionNode] = [
     "room": "3-1",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
       [
         "move:button",
@@ -506,7 +506,7 @@ PROG: list[ProgressionNode] = [
     "room": "3-2",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:dbjump",
       ],
     ],
@@ -668,19 +668,19 @@ PROG: list[ProgressionNode] = [
         "move:rec",
         "move:slow",
         "move:button",
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
       [
         "move:rec",
         "move:slow",
         "move:button",
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
       [
         "move:rec",
         "move:slow",
         "move:button",
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
       [
         "trash:superbomb",
@@ -791,7 +791,7 @@ PROG: list[ProgressionNode] = [
       [
         "move:fdm",
         "move:dbjump",
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
       [
         "move:pause",
@@ -814,7 +814,7 @@ PROG: list[ProgressionNode] = [
     "room": "4-2",
     "requires": [
       [
-        "sweeper:lv2",
+        "sweeper:t2",
       ],
     ],
     "receive": [
@@ -880,7 +880,7 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:button",
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -1163,7 +1163,7 @@ PROG: list[ProgressionNode] = [
     "room": "6-1",
     "requires": [
       [
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:dbjump",
       ],
       [
@@ -1224,19 +1224,19 @@ PROG: list[ProgressionNode] = [
         "move:slow",
         "move:button",
         "move:dbjump",
-        # "sweeper:lv3", out only
+        # "sweeper:t3", out only
       ],
       [
         "move:pause",
         "move:button",
         "move:dbjump",
-        # "sweeper:lv3", out only
+        # "sweeper:t3", out only
       ],
       [
         "move:rew",
         "move:button",
         "move:dbjump",
-        # "sweeper:lv3", out only
+        # "sweeper:t3", out only
       ],
     ],
     "receive": [
@@ -1485,31 +1485,31 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
         "move:fdm",
       ],
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
         "move:pause",
       ],
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
         "move:rec",
       ],
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
         "move:slow",
       ],
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:button",
         "move:rew",
       ],
@@ -1647,17 +1647,17 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:dbjump",
-        "sweeper:lv2",
+        "sweeper:t2",
         "move:rew",
       ],
       [
         "move:dbjump",
-        "sweeper:lv2",
+        "sweeper:t2",
         "move:pause",
       ],
       [
         "move:dbjump",
-        "sweeper:lv2",
+        "sweeper:t2",
         "move:fdm",
       ],
     ],
@@ -1765,22 +1765,22 @@ PROG: list[ProgressionNode] = [
       [
         "move:button",
         "move:rew",
-        "sweeper:lv3",
+        "sweeper:t3",
       ],
       [
         "move:dbjump",
         "move:rew",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:fdm",
       ],
       [
         "move:button",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:pause",
       ],
       [
         "move:dbjump",
-        "sweeper:lv3",
+        "sweeper:t3",
         "move:pause",
         "move:fdm",
       ],
@@ -2119,7 +2119,7 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "upg:retryHolder",
       "upg:timeHolder",
-      "canget:sweeper:lv2",
+      "canget:sweeper:t2",
     ],
   },
   {
@@ -2130,7 +2130,7 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "upg:retryHolder",
       "upg:timeHolder",
-      "canget:sweeper:lv2",
+      "canget:sweeper:t2",
       "trash:bomb",
     ],
   },
@@ -2143,8 +2143,8 @@ PROG: list[ProgressionNode] = [
       "upg:retryHolder",
       "upg:timeHolder",
       "upg:moreTrash",
-      "canget:sweeper:lv2",
-      "canget:sweeper:sand",  # 1
+      "canget:sweeper:t2",
+      "canget:sweeper:sand", # 1
       "trash:bomb",
     ],
   },
@@ -2156,9 +2156,9 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "upg:retryHolder",
       "upg:timeHolder",
-      "canget:sweeper:lv2",
-      "canget:sweeper:lv3",
-      "canget:sweeper:flame",  # 2
+      "canget:sweeper:t2",
+      "canget:sweeper:t3",
+      "canget:sweeper:flame", # 2
       "trash:bomb",
       "trash:superbomb",
     ],
@@ -2171,8 +2171,8 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "upg:retryHolder",
       "upg:timeHolder",
-      "canget:sweeper:lv2",
-      "canget:sweeper:sand",  # 1
+      "canget:sweeper:t2",
+      "canget:sweeper:sand", # 1
       "trash:bomb",
       "trash:superbomb",
     ],
@@ -2185,10 +2185,10 @@ PROG: list[ProgressionNode] = [
     "receive": [
       "upg:retryHolder",
       "upg:timeHolder",
-      "canget:sweeper:lv2",
-      "canget:sweeper:lv3",
-      "canget:sweeper:flame",  # 2
-      "canget:sweeper:water",  # 2
+      "canget:sweeper:t2",
+      "canget:sweeper:t3",
+      "canget:sweeper:flame", # 2
+      "canget:sweeper:water", # 2
       "trash:bomb",
       "trash:superbomb",
     ],
@@ -2200,8 +2200,8 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "upg:timeHolder",
-      "canget:sweeper:lv3",
-      "canget:sweeper:flame",  # 2
+      "canget:sweeper:t3",
+      "canget:sweeper:flame", # 2
       "trash:bomb",
       "trash:superbomb",
       "trash:spikeBullet",
@@ -2213,11 +2213,11 @@ PROG: list[ProgressionNode] = [
       [],
     ],
     "receive": [
-      "canget:sweeper:lv2",
-      "canget:sweeper:lv3",
-      "canget:sweeper:flame",  # 2
-      "canget:sweeper:water",  # 2
-      "canget:sweeper:sand",  # 1
+      "canget:sweeper:t2",
+      "canget:sweeper:t3",
+      "canget:sweeper:flame", # 2
+      "canget:sweeper:water", # 2
+      "canget:sweeper:sand", # 1
       "trash:bomb",
       "trash:superbomb",
       "trash:spikeBullet",
@@ -2227,55 +2227,55 @@ PROG: list[ProgressionNode] = [
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:lv2",
+        "canget:sweeper:t2",
       ],
     ],
     "receive": [
-      "sweeper:lv2",
+      "sweeper:t2",
     ],
   },
   {
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:lv3",
+        "canget:sweeper:t3",
       ],
     ],
     "receive": [
-      "sweeper:lv3",
+      "sweeper:t3",
     ],
   },
   {
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:flame",  # 2
+        "canget:sweeper:flame", # 2
       ],
     ],
     "receive": [
-      "sweeper:flame",  # 2
+      "sweeper:flame", # 2
     ],
   },
   {
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:water",  # 2
+        "canget:sweeper:water", # 2
       ],
     ],
     "receive": [
-      "sweeper:water",  # 2
+      "sweeper:water", # 2
     ],
   },
   {
     "room": "null-shop",
     "requires": [
       [
-        "canget:sweeper:sand",  # 1
+        "canget:sweeper:sand", # 1
       ],
     ],
     "receive": [
-      "sweeper:sand",  # 1
+      "sweeper:sand", # 1
     ],
   },
   # {
