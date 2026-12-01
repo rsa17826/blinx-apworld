@@ -25,6 +25,14 @@ PROG: list[ProgressionNode] = [
       [
         "move:button",
       ],
+      [
+        "sweeper:t3",
+        "trash:bomb",
+      ],
+      [
+        "sweeper:t3",
+        "trash:superbomb",
+      ],
     ],
     "receive": [
       "level:1-2",
@@ -901,7 +909,12 @@ PROG: list[ProgressionNode] = [
     "room": "5-1",
     "requires": [
       [
+        "move:button",
         "move:dbjump",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
       ],
     ],
     "receive": [
@@ -923,12 +936,30 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:pause",
+        "move:button",
       ],
       [
         "move:slow",
+        "move:button",
       ],
       [
         "move:rew",
+        "move:button",
+      ],
+      [
+        "move:pause",
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:slow",
+        "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:rew",
+        "move:dbjump",
+        "move:fdm",
       ],
     ],
     "receive": [
