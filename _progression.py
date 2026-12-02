@@ -241,27 +241,26 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:water",
-        "sweeper:button",
-        "sweeper:rew",
+        "move:button",
+        "move:rew",
         # "move:dbjump", # only to get out
       ],
       [
         "sweeper:water",
-        "sweeper:button",
-        "sweeper:pause",
+        "move:button",
+        "move:pause",
         # "move:dbjump", # only to get out
       ],
       [
         "sweeper:water",
-        "sweeper:button",
-        "sweeper:slow",
+        "move:button",
+        "move:slow",
         # "move:dbjump", # only to get out
       ],
       [
         "sweeper:water",
-        "sweeper:button",
-        "sweeper:fdm",
-        "sweeper:fdm",
+        "move:button",
+        "move:fdm",
         "move:dbjump",
       ],
     ],
