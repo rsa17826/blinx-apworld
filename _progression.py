@@ -1941,11 +1941,13 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:ff",
+        "move:dbjump",
         "move:button",
         "move:pause",
       ],
       [
         "move:target",
+        "move:dbjump",
         "move:button",
         "move:pause",
       ],
@@ -1957,10 +1959,11 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:ff",
+        "move:dbjump",
         "move:button",
-        "move:ff",
       ],
       [
+        "move:dbjump",
         "move:target",
         "move:button",
         "move:ff",
