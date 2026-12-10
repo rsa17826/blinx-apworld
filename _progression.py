@@ -285,10 +285,6 @@ PROG: list[ProgressionNode] = [
       ],
       [
         "move:fdm",
-        "move:button",
-      ],
-      [
-        "move:fdm",
         "move:dbjump",
       ],
       [
@@ -319,6 +315,17 @@ PROG: list[ProgressionNode] = [
       [
         "sweeper:t3",
         "move:button",
+        "move:slow",
+      ],
+      [
+        "sweeper:t3",
+        "move:button",
+        "move:pause",
+      ],
+      [
+        "sweeper:t3",
+        "move:button",
+        "move:rew",
       ],
       [
         "move:dbjump",
@@ -504,14 +511,6 @@ PROG: list[ProgressionNode] = [
       [
         "sweeper:t3",
       ],
-      [
-        "move:button",
-        "move:dbjump",
-      ],
-      [
-        "move:button",
-        "move:fdm",
-      ],
     ],
     "receive": [
       "cat:red",
@@ -671,23 +670,7 @@ PROG: list[ProgressionNode] = [
   },
   {
     "room": "3-3",
-    "requires": [
-      [
-        "move:dbjump",
-      ],
-      [
-        "move:fdm",
-      ],
-      [
-        "move:slow",
-      ],
-      [
-        "move:pause",
-      ],
-      [
-        "move:rew",
-      ],
-    ],
+    "requires": [],
     "receive": [
       "cat:silver",
     ],
@@ -723,10 +706,17 @@ PROG: list[ProgressionNode] = [
       [
         "trash:superbomb",
         "move:dbjump",
+        "move:button",
       ],
       [
         "move:fdm",
         "move:dbjump",
+        "trash:superbomb",
+      ],
+      [
+        "move:fdm",
+        "move:dbjump",
+        "move:rew",
       ],
     ],
     "receive": [
@@ -762,6 +752,7 @@ PROG: list[ProgressionNode] = [
       [
         "trash:superbomb",
         "move:dbjump",
+        "move:button",
       ],
     ],
     "receive": [
@@ -796,6 +787,7 @@ PROG: list[ProgressionNode] = [
       [
         "trash:superbomb",
         "move:dbjump",
+        "move:button",
       ],
     ],
     "receive": [
@@ -827,6 +819,7 @@ PROG: list[ProgressionNode] = [
       [
         "trash:superbomb",
         "move:dbjump",
+        "move:button",
       ],
     ],
     "receive": [
@@ -843,6 +836,7 @@ PROG: list[ProgressionNode] = [
       [
         "move:rec",
         "move:dbjump",
+        "move:button",
       ],
     ],
     "receive": [
@@ -1041,11 +1035,12 @@ PROG: list[ProgressionNode] = [
       [
         "move:dbjump",
         "move:pause",
+        "move:fdm",
       ],
       [
         "move:dbjump",
         "move:pause",
-        "move:rew",
+        "move:button",
       ],
     ],
     "receive": [
@@ -1093,11 +1088,13 @@ PROG: list[ProgressionNode] = [
       [
         "move:dbjump",
         "move:pause",
+        "move:button",
       ],
       [
         "move:dbjump",
         "move:pause",
         "move:rew",
+        "move:button",
       ],
     ],
     "receive": [
@@ -1295,18 +1292,22 @@ PROG: list[ProgressionNode] = [
       [
         "move:fdm",
         "move:button",
+        "move:target",
       ],
       [
         "move:slow",
         "move:button",
+        "move:target",
       ],
       [
         "move:pause",
         "move:button",
+        "move:target",
       ],
       [
         "move:rew",
         "move:button",
+        "move:target",
       ],
     ],
     "receive": [
@@ -1377,6 +1378,24 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:dbjump",
+        "move:fdm",
+      ],
+      [
+        "move:slow",
+        "move:button",
+        "move:dbjump",
+        "move:target",
+      ],
+      [
+        "move:pause",
+        "move:button",
+        "move:dbjump",
+        "move:target",
+      ],
+      [
+        "move:rew",
+        "move:button",
+        "move:dbjump",
         "move:target",
       ],
     ],
@@ -1388,50 +1407,12 @@ PROG: list[ProgressionNode] = [
     "room": "6-3",
     "requires": [
       [
-        "move:target",
         "move:dbjump",
         "move:rew",
       ],
       [
-        "move:target",
-        "move:dbjump",
-        "move:rew",
-        "move:button",
-      ],
-      [
-        "move:target",
-        "move:dbjump",
-        "move:rew",
-        "move:rew",
-      ],
-      [
-        "move:target",
-        "move:dbjump",
-        "move:rew",
-        "move:rec",
-      ],
-      [
-        "move:target",
         "move:dbjump",
         "move:fdm",
-      ],
-      [
-        "move:target",
-        "move:dbjump",
-        "move:fdm",
-        "move:button",
-      ],
-      [
-        "move:target",
-        "move:dbjump",
-        "move:fdm",
-        "move:rew",
-      ],
-      [
-        "move:target",
-        "move:dbjump",
-        "move:fdm",
-        "move:rec",
       ],
     ],
     "receive": [
@@ -1720,16 +1701,24 @@ PROG: list[ProgressionNode] = [
     "room": "7-2",
     "requires": [
       [
+        "move:dbjump",
         "move:rew",
         "move:pause",
       ],
       [
+        "move:dbjump",
         "move:rew",
         "move:pause",
       ],
       [
         "move:dbjump",
         "move:fdm",
+        "move:pause",
+      ],
+      [
+        "move:dbjump",
+        "move:fdm",
+        "trash:superbomb", # some way to hit the spiker through the pause gate
       ],
     ],
     "receive": [
@@ -1813,10 +1802,12 @@ PROG: list[ProgressionNode] = [
     "room": "7-2",
     "requires": [
       [
+        "move:dbjump",
         "move:rew",
         "move:pause",
       ],
       [
+        "move:dbjump",
         "move:rew",
         "move:pause",
       ],

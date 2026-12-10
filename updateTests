@@ -1,12 +1,12 @@
 #!/usr/bin/env sh
 set -eu
+cd ~/projects/ap-client-tester
+test -f "$1".json || exit
 cd ~/projects/MultiworldGG/worlds/blinx/
 ./start &
 pid=$!
 trap 'fuser -k 38281/tcp' EXIT
 cd ~/projects/ap-client-tester
-test -f "$1".json || exit
-set +e
 if test -f "$(($1 + 1))".json; then
   echo "$(($1 + 1)).json exists"
   exit 1
