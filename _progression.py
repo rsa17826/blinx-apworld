@@ -1805,16 +1805,17 @@ PROG: list[ProgressionNode] = [
       [
         "move:button",
         "move:rew",
+        "sweeper:t3",
       ],
       [
         "move:dbjump",
-        "move:rew",
         "move:fdm",
-        "move:button",
+        "move:button", # did it once without button but can't make the jump again
       ],
       [
         "move:button",
         "move:pause",
+        "sweeper:t3",
       ],
       [
         "move:dbjump",
