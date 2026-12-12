@@ -29,6 +29,6 @@
 @info invalid cat $2
 @endregex
 
-@regex ""
-@warn ""
-@endregex
+~ @regex ""
+~ @warn ""
+~ @endregex

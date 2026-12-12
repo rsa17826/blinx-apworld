@@ -191,6 +191,20 @@ OPTIONS = {
       Toggle,
     ),
   ),
+  "Invinites": (
+    (
+      "infinite_gold",
+      "infnite gold forever",
+      True,
+      Toggle,
+    ),
+    (
+      "specific_time_controls",
+      "select exactly what time controls to have before entering every level - more can still be obtained in level but all collected are reset to a selected set when entering any level",
+      True,
+      Toggle,
+    ),
+  ),
 }
 
 EXTRA_SLOT_DATA: dict[str, int | float | str] = {}

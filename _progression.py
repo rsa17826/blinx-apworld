@@ -692,31 +692,37 @@ PROG: list[ProgressionNode] = [
         "move:rec",
         "move:slow",
         "move:button",
+        "upg:retryHolder#1",
       ],
       [
         "move:rec",
         "move:pause",
         "move:button",
+        "upg:retryHolder#1",
       ],
       [
         "move:rec",
         "move:rew",
         "move:button",
+        "upg:retryHolder#1",
       ],
       [
         "trash:superbomb",
         "move:dbjump",
         "move:button",
+        "upg:retryHolder#1",
       ],
       [
         "move:fdm",
         "move:dbjump",
         "trash:superbomb",
+        "upg:retryHolder#1",
       ],
       [
         "move:fdm",
         "move:dbjump",
         "move:rew",
+        "upg:retryHolder#1",
       ],
     ],
     "receive": [
@@ -848,6 +854,7 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:button",
+        "upg:retryHolder#1",
       ],
     ],
     "receive": [
@@ -908,6 +915,7 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "move:button",
+        "upg:retryHolder#1",
       ],
     ],
     "receive": [
@@ -961,7 +969,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "4-4",
     "requires": [
-      [],
+      [
+        "upg:retryHolder#1",
+      ],
     ],
     "receive": [
       "level:5-1",
@@ -974,10 +984,12 @@ PROG: list[ProgressionNode] = [
       [
         "move:button",
         "move:dbjump",
+        "upg:retryHolder#2",
       ],
       [
         "move:dbjump",
         "move:fdm",
+        "upg:retryHolder#2",
       ],
     ],
     "receive": [
@@ -1054,26 +1066,31 @@ PROG: list[ProgressionNode] = [
         "move:dbjump",
         "move:button",
         "move:slow",
+        "upg:retryHolder#2",
       ],
       [
         "move:dbjump",
         "move:button",
         "move:rew",
+        "upg:retryHolder#2",
       ],
       [
         "move:dbjump",
         "move:button",
         "move:rec",
+        "upg:retryHolder#2",
       ],
       [
         "move:dbjump",
         "move:button",
         "move:pause",
+        "upg:retryHolder#2",
       ],
       [
         "move:dbjump",
         "move:button",
         "move:fdm",
+        "upg:retryHolder#2",
       ],
     ],
     "receive": [
@@ -1152,6 +1169,7 @@ PROG: list[ProgressionNode] = [
       [
         "move:button",
         "move:dbjump",
+        "upg:retryHolder#2",
       ],
     ],
     "receive": [
@@ -1203,7 +1221,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "5-4",
     "requires": [
-      [],
+      [
+        "upg:retryHolder#2",
+      ],
     ],
     "receive": [
       "level:6-1",
@@ -1218,6 +1238,7 @@ PROG: list[ProgressionNode] = [
         "move:dbjump",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:rec",
@@ -1225,6 +1246,7 @@ PROG: list[ProgressionNode] = [
         "move:dbjump",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:rec",
@@ -1232,6 +1254,7 @@ PROG: list[ProgressionNode] = [
         "move:dbjump",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:rec",
@@ -1239,6 +1262,7 @@ PROG: list[ProgressionNode] = [
         "move:dbjump",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
     ],
     "receive": [
@@ -1288,26 +1312,31 @@ PROG: list[ProgressionNode] = [
       [
         "move:fdm",
         "move:dbjump",
+        "upg:retryHolder#3",
       ],
       [
         "move:fdm",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:slow",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:pause",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
       [
         "move:rew",
         "move:button",
         "move:target",
+        "upg:retryHolder#3",
       ],
     ],
     "receive": [
@@ -1409,10 +1438,12 @@ PROG: list[ProgressionNode] = [
       [
         "move:dbjump",
         "move:rew",
+        "upg:retryHolder#3",
       ],
       [
         "move:dbjump",
         "move:fdm",
+        "upg:retryHolder#3",
       ],
     ],
     "receive": [
@@ -1503,7 +1534,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "6-4",
     "requires": [
-      [],
+      [
+        "upg:retryHolder#3",
+      ],
     ],
     "receive": [
       "level:7-1",
@@ -1513,31 +1546,11 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-1",
     "requires": [
-      [
-        "move:dbjump",
-        "move:button",
-        "move:fdm",
-      ],
-      [
-        "move:dbjump",
-        "move:button",
-        "move:pause",
-      ],
-      [
-        "move:dbjump",
-        "move:button",
-        "move:rec",
-      ],
-      [
-        "move:dbjump",
-        "move:button",
-        "move:slow",
-      ],
-      [
-        "move:dbjump",
-        "move:button",
-        "move:rew",
-      ],
+      ["move:dbjump", "move:button", "move:fdm", "upg:retryHolder#4"],
+      ["move:dbjump", "move:button", "move:pause", "upg:retryHolder#4"],
+      ["move:dbjump", "move:button", "move:rec", "upg:retryHolder#4"],
+      ["move:dbjump", "move:button", "move:slow", "upg:retryHolder#4"],
+      ["move:dbjump", "move:button", "move:rew", "upg:retryHolder#4"],
     ],
     "receive": [
       "level:7-2",
@@ -1684,21 +1697,9 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-2",
     "requires": [
-      [
-        "move:dbjump",
-        "move:rew",
-        "move:pause",
-      ],
-      [
-        "move:dbjump",
-        "move:rew",
-        "move:pause",
-      ],
-      [
-        "move:dbjump",
-        "move:fdm",
-        "move:pause",
-      ],
+      ["move:dbjump", "move:rew", "move:pause", "upg:retryHolder#4"],
+      ["move:dbjump", "move:rew", "move:pause", "upg:retryHolder#4"],
+      ["move:dbjump", "move:fdm", "move:pause", "upg:retryHolder#4"],
     ],
     "receive": [
       "level:7-3",
@@ -1802,27 +1803,15 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-3",
     "requires": [
-      [
-        "move:button",
-        "move:rew",
-        "sweeper:t3",
-      ],
+      ["move:button", "move:rew", "sweeper:t3", "upg:retryHolder#4"],
       [
         "move:dbjump",
         "move:fdm",
         "move:button", # did it once without button but can't make the jump again
+        "upg:retryHolder#4",
       ],
-      [
-        "move:button",
-        "move:pause",
-        "sweeper:t3",
-      ],
-      [
-        "move:dbjump",
-        "move:pause",
-        "move:fdm",
-        "move:button",
-      ],
+      ["move:button", "move:pause", "sweeper:t3", "upg:retryHolder#4"],
+      ["move:dbjump", "move:pause", "move:fdm", "move:button", "upg:retryHolder#4"],
     ],
     "receive": [
       "level:7-4",
@@ -1966,7 +1955,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "7-4",
     "requires": [
-      [],
+      ["upg:retryHolder#4"],
     ],
     "receive": [
       "level:8-1",
@@ -1976,47 +1965,12 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-1",
     "requires": [
-      [
-        "upg:retryHolder#3",
-        "move:fdm",
-        "move:dbjump",
-        "move:button",
-        "move:pause",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:ff",
-        "move:dbjump",
-        "move:button",
-        "move:pause",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:target",
-        "move:dbjump",
-        "move:button",
-        "move:pause",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:fdm",
-        "move:dbjump",
-        "move:button",
-        "move:ff",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:ff",
-        "move:dbjump",
-        "move:button",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:dbjump",
-        "move:target",
-        "move:button",
-        "move:ff",
-      ],
+      ["upg:retryHolder#3", "move:fdm", "move:dbjump", "move:button", "move:pause", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:ff", "move:dbjump", "move:button", "move:pause", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:target", "move:dbjump", "move:button", "move:pause", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:fdm", "move:dbjump", "move:button", "move:ff", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:ff", "move:dbjump", "move:button", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:dbjump", "move:target", "move:button", "move:ff", "upg:retryHolder#5"],
     ],
     "receive": [
       "level:8-2",
@@ -2078,17 +2032,8 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-2",
     "requires": [
-      [
-        "upg:retryHolder#3",
-        "move:button",
-        "move:dbjump",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:dbjump",
-        "move:ff",
-        "move:dbjump",
-      ],
+      ["upg:retryHolder#3", "move:button", "move:dbjump", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:dbjump", "move:ff", "move:dbjump", "upg:retryHolder#5"],
     ],
     "receive": [
       "level:8-3",
@@ -2156,28 +2101,10 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-3",
     "requires": [
-      [
-        "upg:retryHolder#3",
-        "move:pause",
-        "move:rec",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:fdm",
-        "move:rec",
-        "move:dbjump",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:pause",
-        "move:ff",
-      ],
-      [
-        "upg:retryHolder#3",
-        "move:fdm",
-        "move:ff",
-        "move:dbjump",
-      ],
+      ["upg:retryHolder#3", "move:pause", "move:rec", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:fdm", "move:rec", "move:dbjump", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:pause", "move:ff", "upg:retryHolder#5"],
+      ["upg:retryHolder#3", "move:fdm", "move:ff", "move:dbjump", "upg:retryHolder#5"],
     ],
     "receive": [
       "level:8-4",
@@ -2231,9 +2158,7 @@ PROG: list[ProgressionNode] = [
   {
     "room": "8-4",
     "requires": [
-      [
-        "upg:retryHolder#3",
-      ],
+      ["upg:retryHolder#5"],
     ],
     "receive": [
       # "level:9-1",
