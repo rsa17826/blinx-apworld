@@ -1021,18 +1021,7 @@ PROG: list[ProgressionNode] = [
         "move:rew",
         "move:button",
       ],
-      [
-        "move:pause",
-        "move:dbjump",
-        "move:fdm",
-      ],
-      [
-        "move:slow",
-        "move:dbjump",
-        "move:fdm",
-      ],
-      [
-        "move:rew",
+      `[
         "move:dbjump",
         "move:fdm",
       ],
@@ -1742,14 +1731,10 @@ PROG: list[ProgressionNode] = [
         "move:ff",
       ],
       [
-        "move:rew",
-        "move:pause",
-        "move:ff",
-      ],
-      [
         "move:dbjump",
         "move:fdm",
         "move:ff",
+        "move:pause",
       ],
     ],
     "receive": [
