@@ -710,7 +710,7 @@ PROG: list[ProgressionNode] = [
         "upg:retryHolder#1",
       ],
       [
-        "trash:superbomb",
+        # "trash:superbomb", # not required, octobollons can shoot tall trash
         "move:dbjump",
         "move:button",
         "upg:retryHolder#1",
@@ -718,7 +718,7 @@ PROG: list[ProgressionNode] = [
       [
         "move:fdm",
         "move:dbjump",
-        "trash:superbomb",
+        # "trash:superbomb", # not required, octobollons can shoot tall trash
         "upg:retryHolder#1",
       ],
       [
@@ -777,7 +777,7 @@ PROG: list[ProgressionNode] = [
         "sweeper:t3",
       ],
       [
-        "trash:superbomb",
+        # "trash:superbomb", # not required, octobollons can shoot tall trash
         "move:dbjump",
         "move:button",
       ],
@@ -812,7 +812,7 @@ PROG: list[ProgressionNode] = [
         "move:button",
       ],
       [
-        "trash:superbomb",
+        # "trash:superbomb", # not required, octobollons can shoot tall trash
         "move:dbjump",
         "move:button",
       ],
@@ -844,7 +844,7 @@ PROG: list[ProgressionNode] = [
         "move:button",
       ],
       [
-        "trash:superbomb",
+        # "trash:superbomb", # not required, octobollons can shoot tall trash
         "move:dbjump",
         "move:button",
       ],
