@@ -346,6 +346,9 @@ PROG: list[ProgressionNode] = [
       [
         "sweeper:t2",
       ],
+      [
+        "sweeper:t3",
+      ],
     ],
     "receive": [
       "cat:blue",
@@ -756,6 +759,24 @@ PROG: list[ProgressionNode] = [
         "sweeper:t2",
       ],
       [
+        "move:rec",
+        "move:slow",
+        "move:button",
+        "sweeper:t3",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
+        "sweeper:t3",
+      ],
+      [
+        "move:rec",
+        "move:slow",
+        "move:button",
+        "sweeper:t3",
+      ],
+      [
         "trash:superbomb",
         "move:dbjump",
         "move:button",
@@ -872,6 +893,11 @@ PROG: list[ProgressionNode] = [
         "sweeper:t2",
       ],
       [
+        "move:fdm",
+        "move:dbjump",
+        "sweeper:t3",
+      ],
+      [
         "move:pause",
       ],
     ],
@@ -893,6 +919,9 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:t2",
+      ],
+      [
+        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -1021,7 +1050,7 @@ PROG: list[ProgressionNode] = [
         "move:rew",
         "move:button",
       ],
-      `[
+      [
         "move:dbjump",
         "move:fdm",
       ],
@@ -1715,6 +1744,21 @@ PROG: list[ProgressionNode] = [
       [
         "move:dbjump",
         "sweeper:t2",
+        "move:fdm",
+      ],
+      [
+        "move:dbjump",
+        "sweeper:t3",
+        "move:rew",
+      ],
+      [
+        "move:dbjump",
+        "sweeper:t3",
+        "move:pause",
+      ],
+      [
+        "move:dbjump",
+        "sweeper:t3",
         "move:fdm",
       ],
     ],
