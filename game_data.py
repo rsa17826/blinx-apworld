@@ -103,6 +103,11 @@ class EventDef(TypedDict):
 # this can just be an empty list.
 EVENTS: list[EventDef] = []
 
+# TODO expand each upgrade to all it's requires automatically
+UPGRADES: dict[str, list[str]] = {
+  "sweeper:t1": ["sweeper:t2", "sweeper:sand"],
+  "sweeper:t2": ["sweeper:t3", "sweeper:flame", "sweeper:water"],
+}
 
 # ---------------------------------------------------------------------------
 # Item categorization
