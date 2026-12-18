@@ -17,6 +17,7 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-1",
+      "sweeper:t1",
     ],
   },
   {
@@ -345,9 +346,6 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:t2",
-      ],
-      [
-        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -747,36 +745,6 @@ PROG: list[ProgressionNode] = [
         "sweeper:t2",
       ],
       [
-        "move:rec",
-        "move:slow",
-        "move:button",
-        "sweeper:t2",
-      ],
-      [
-        "move:rec",
-        "move:slow",
-        "move:button",
-        "sweeper:t2",
-      ],
-      [
-        "move:rec",
-        "move:slow",
-        "move:button",
-        "sweeper:t3",
-      ],
-      [
-        "move:rec",
-        "move:slow",
-        "move:button",
-        "sweeper:t3",
-      ],
-      [
-        "move:rec",
-        "move:slow",
-        "move:button",
-        "sweeper:t3",
-      ],
-      [
         # "trash:superbomb", # not required, octobollons can shoot tall trash
         "move:dbjump",
         "move:button",
@@ -893,11 +861,6 @@ PROG: list[ProgressionNode] = [
         "sweeper:t2",
       ],
       [
-        "move:fdm",
-        "move:dbjump",
-        "sweeper:t3",
-      ],
-      [
         "move:pause",
       ],
     ],
@@ -919,9 +882,6 @@ PROG: list[ProgressionNode] = [
     "requires": [
       [
         "sweeper:t2",
-      ],
-      [
-        "sweeper:t3",
       ],
     ],
     "receive": [
@@ -1744,21 +1704,6 @@ PROG: list[ProgressionNode] = [
       [
         "move:dbjump",
         "sweeper:t2",
-        "move:fdm",
-      ],
-      [
-        "move:dbjump",
-        "sweeper:t3",
-        "move:rew",
-      ],
-      [
-        "move:dbjump",
-        "sweeper:t3",
-        "move:pause",
-      ],
-      [
-        "move:dbjump",
-        "sweeper:t3",
         "move:fdm",
       ],
     ],

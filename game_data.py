@@ -104,10 +104,51 @@ class EventDef(TypedDict):
 EVENTS: list[EventDef] = []
 
 # TODO expand each upgrade to all it's requires automatically
+# also make sure it checks that all are granted items
 UPGRADES: dict[str, list[str]] = {
   "sweeper:t1": ["sweeper:t2", "sweeper:sand"],
   "sweeper:t2": ["sweeper:t3", "sweeper:flame", "sweeper:water"],
 }
+from itertools import product
+
+
+def _upgrade_closure(item: str) -> list[str]:
+  """item plus every item reachable through UPGRADES, in stable order."""
+  out: list[str] = [item]
+  for nxt in UPGRADES.get(item, []):
+    for sub in _upgrade_closure(nxt):
+      if sub not in out:
+        out.append(sub)
+
+
+
+  return out
+
+
+def expand_requires(requires: list[list[str]]) -> list[list[str]]:
+  """OR-of-AND -> OR-of-AND where every item that has an UPGRADES entry
+  is replaced by 'it or anything it upgrades into'."""
+  result: list[list[str]] = []
+  for group in requires:
+    if len(group) == 0:
+      result.append([])
+      continue
+
+    # "item#N" style counts: expand only the base name, keep the suffix.
+    per_item_options: list[list[str]] = []
+    for item in group:
+      base, sep, count = item.partition("#")
+      per_item_options.append([alt + sep + count for alt in _upgrade_closure(base)])
+
+    for combo in product(*per_item_options):
+      combo_list = list(dict.fromkeys(combo)) # dedupe within the AND group
+      if combo_list not in result:
+        result.append(combo_list)
+
+
+
+  return result
+
 
 # ---------------------------------------------------------------------------
 # Item categorization
@@ -274,11 +315,32 @@ def validate_config() -> None:
   for event in EVENTS:
     granted_items.add(event["item_name"])
 
+  # --- UPGRADES: every key and value must be a real granted pool item ---
+  for key, values in UPGRADES.items():
+    for name in (key, *values):
+      if name not in granted_items:
+        errors.append(f"UPGRADES references '{name}', which is never granted anywhere.")
+      elif name.startswith(NON_POOL_PREFIXES):
+        errors.append(f"UPGRADES references '{name}', which is never a real pool item.")
+
+
+
+  def _has_cycle(start: str, seen: tuple[str, ...] = ()) -> bool:
+    if start in seen:
+      return True
+
+    return any(_has_cycle(n, seen + (start,)) for n in UPGRADES.get(start, []))
+
+  for key in UPGRADES:
+    if _has_cycle(key):
+      errors.append(f"UPGRADES has a cycle through '{key}'.")
+
+
   # --- Every item referenced in a requirement (progression or connection)
   #     must actually be granted somewhere, or it can never be satisfied. ---
   referenced_items: set[str] = set()
   for node in PROG:
-    for group in node.get("requires", []):
+    for group in node["requires"]:
       referenced_items.update(group)
 
 

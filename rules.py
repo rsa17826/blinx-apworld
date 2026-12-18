@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from functools import reduce
-
 from rule_builder.rules import Has, Rule, True_
 
 from worlds.AutoWorld import World
@@ -32,43 +30,18 @@ def set_all_entrance_rules(world: World) -> None:
 def set_all_location_rules(world: World) -> None:
   for node in PROG:
     room = node["room"]
-    requires = node.get("requires", [])
-
-    if any(len(_and) == 0 for _and in requires):
+    rule = reqs_to_rule(node["requires"])
+    if rule is None:
       continue
 
-    allConditions: list[Rule[World]] = []
-    for _and in requires:
-      clean_items: list[str] = list(_and)
+    for itemInfo in node["receive"]:
+      if itemInfo.startswith(data.LOCATION_ITEM_PREFIXES + data.EVENT_ITEM_PREFIXES):
+        world.set_rule(world.get_location(f"{room} - {itemInfo}"), rule)
 
-      sub_rule: Rule | None = None
-      for item in clean_items:
-        if "#" in item:
-          temprule = Has(item.split("#")[0], int(item.split("#")[1]))
-        else:
-          temprule = Has(item)
-
-        sub_rule = temprule if sub_rule is None else (sub_rule & temprule)
-
-      if sub_rule is not None:
-        allConditions.append(sub_rule)
-
-
-    if allConditions:
-      rule = reduce(lambda a, s: a | s, allConditions)
-      for itemInfo in node["receive"]:
-        if itemInfo.startswith(data.LOCATION_ITEM_PREFIXES + data.EVENT_ITEM_PREFIXES):
-          loc_name = f"{room} - {itemInfo}"
-          location = world.get_location(loc_name)
-          world.set_rule(location, rule)
-
-        for prefix, template in data.LINKED_EVENT_TEMPLATES.items():
-          if itemInfo.startswith(prefix):
-            index = itemInfo.split(":", 1)[1]
-            event_name = template.format(room=room, index=index)
-            event_location = world.get_location(event_name)
-            world.set_rule(event_location, rule)
-
+      for prefix, template in data.LINKED_EVENT_TEMPLATES.items():
+        if itemInfo.startswith(prefix):
+          index = itemInfo.split(":", 1)[1]
+          world.set_rule(world.get_location(template.format(room=room, index=index)), rule)
 
 
 
