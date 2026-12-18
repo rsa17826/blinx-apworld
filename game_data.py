@@ -27,6 +27,7 @@ from __future__ import annotations
 from typing import NotRequired, TypedDict
 
 from ._progression import PROG
+from itertools import product
 
 
 # ---------------------------------------------------------------------------
@@ -109,46 +110,6 @@ UPGRADES: dict[str, list[str]] = {
   "sweeper:t1": ["sweeper:t2", "sweeper:sand"],
   "sweeper:t2": ["sweeper:t3", "sweeper:flame", "sweeper:water"],
 }
-from itertools import product
-
-
-def _upgrade_closure(item: str) -> list[str]:
-  """item plus every item reachable through UPGRADES, in stable order."""
-  out: list[str] = [item]
-  for nxt in UPGRADES.get(item, []):
-    for sub in _upgrade_closure(nxt):
-      if sub not in out:
-        out.append(sub)
-
-
-
-  return out
-
-
-def expand_requires(requires: list[list[str]]) -> list[list[str]]:
-  """OR-of-AND -> OR-of-AND where every item that has an UPGRADES entry
-  is replaced by 'it or anything it upgrades into'."""
-  result: list[list[str]] = []
-  for group in requires:
-    if len(group) == 0:
-      result.append([])
-      continue
-
-    # "item#N" style counts: expand only the base name, keep the suffix.
-    per_item_options: list[list[str]] = []
-    for item in group:
-      base, sep, count = item.partition("#")
-      per_item_options.append([alt + sep + count for alt in _upgrade_closure(base)])
-
-    for combo in product(*per_item_options):
-      combo_list = list(dict.fromkeys(combo)) # dedupe within the AND group
-      if combo_list not in result:
-        result.append(combo_list)
-
-
-
-  return result
-
 
 # ---------------------------------------------------------------------------
 # Item categorization
@@ -258,6 +219,44 @@ EXTRA_SLOT_DATA: dict[str, int | float | str] = {}
 # ---------------------------------------------------------------------------
 # Validation
 # ---------------------------------------------------------------------------
+
+
+def _upgrade_closure(item: str) -> list[str]:
+  """item plus every item reachable through UPGRADES, in stable order."""
+  out: list[str] = [item]
+  for nxt in UPGRADES.get(item, []):
+    for sub in _upgrade_closure(nxt):
+      if sub not in out:
+        out.append(sub)
+
+
+
+  return out
+
+
+def expand_requires(requires: list[list[str]]) -> list[list[str]]:
+  """OR-of-AND -> OR-of-AND where every item that has an UPGRADES entry
+  is replaced by 'it or anything it upgrades into'."""
+  result: list[list[str]] = []
+  for group in requires:
+    if len(group) == 0:
+      result.append([])
+      continue
+
+    # "item#N" style counts: expand only the base name, keep the suffix.
+    per_item_options: list[list[str]] = []
+    for item in group:
+      base, sep, count = item.partition("#")
+      per_item_options.append([alt + sep + count for alt in _upgrade_closure(base)])
+
+    for combo in product(*per_item_options):
+      combo_list = list(dict.fromkeys(combo)) # dedupe within the AND group
+      if combo_list not in result:
+        result.append(combo_list)
+
+
+
+  return result
 
 
 class DataConsistencyError(Exception):
