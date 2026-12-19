@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+trap 'rm -f ~/projects/MultiworldGG/output/apworlds/blinx.apworld; exit 0' TERM
+if test -n "$VERSION"; then
+  sed -i 's/"world_version": .*,/"world_version": "'"$VERSION"'.0.0",/' archipelago.json
+fi
+../../.venv/bin/python make_apworlds.py blinx &>/dev/tty
+echo ~/projects/MultiworldGG/output/apworlds/blinx.apworld
+
+while :; do
+  sleep 1
+done

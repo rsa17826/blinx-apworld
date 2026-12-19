@@ -16,7 +16,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-os.chdir("/home/nyix/projects/Archipelago")
+os.chdir("/home/nyix/projects/MultiworldGG")
 sys.path.insert(0, os.getcwd())
 
 from Utils import version_tuple # type: ignore
