@@ -201,14 +201,14 @@ OPTIONS = {
   "Invinites": (
     (
       "infinite_gold",
-      "infnite gold forever",
+      "get 5 9's of gold, games default max cap",
       True,
       Toggle,
     ),
     (
       "specific_time_controls",
-      "select exactly what time controls to have before entering every level - more can still be obtained in level but all collected are reset to a selected set when entering any level",
-      True,
+      "select exactly what time controls to have before entering every level - more can still be obtained in level but all collected are reset to the selected set when entering any level",
+      False,
       Toggle,
     ),
   ),
