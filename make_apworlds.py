@@ -20,8 +20,11 @@ os.chdir("/home/nyix/projects/MultiworldGG")
 sys.path.insert(0, os.getcwd())
 
 from Utils import version_tuple # type: ignore
+import worlds
 from worlds.AutoWorld import AutoWorldRegister
 from worlds.Files import APWorldContainer
+
+worlds.ensure_worlds_loaded(write_launcher_cache=False)
 
 # NOTE: we deliberately do NOT `import setup` — setup.py calls cx_Freeze.setup(...)
 # unconditionally at module level (not guarded by `if __name__ == "__main__"`),
@@ -47,6 +50,7 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 only = set(sys.argv[1:])
 
+built = False
 for worldname, worldtype in AutoWorldRegister.world_types.items():
   if worldname in non_apworlds:
     continue
@@ -122,3 +126,8 @@ for worldname, worldtype in AutoWorldRegister.world_types.items():
     zf.writestr(apworld.manifest_path, json.dumps(manifest))
 
   print(f"built {zip_path}")
+  built = True
+
+
+if not built:
+  raise SystemExit(f"no world matched {sorted(only)}; available: {sorted(AutoWorldRegister.world_types)}")
