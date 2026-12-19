@@ -17,7 +17,7 @@ PROG: list[ProgressionNode] = [
     ],
     "receive": [
       "level:1-1",
-      "sweeper:t1",
+      # "sweeper:t1",
     ],
   },
   {

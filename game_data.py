@@ -107,7 +107,7 @@ EVENTS: list[EventDef] = []
 # TODO expand each upgrade to all it's requires automatically
 # also make sure it checks that all are granted items
 UPGRADES: dict[str, list[str]] = {
-  "sweeper:t1": ["sweeper:t2", "sweeper:sand"],
+  # "sweeper:t1": ["sweeper:t2", "sweeper:sand"],
   "sweeper:t2": ["sweeper:t3", "sweeper:flame", "sweeper:water"],
 }
 
